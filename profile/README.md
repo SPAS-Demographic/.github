@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="../images/SPAS-logo.png" alt="SPAS logo" width="300"/>
+  <img src="../images/SPAS-logo.png" alt="SPAS logo" width="400"/>
 </p>
 
 ## What We Do
