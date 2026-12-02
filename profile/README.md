@@ -1,4 +1,6 @@
-![](../images/SPAS-logo.png)
+<p align="center">
+  <img src="../images/SPAS-logo.png" alt="SPAS logo" width="300"/>
+</p>
 
 ## What We Do
 
